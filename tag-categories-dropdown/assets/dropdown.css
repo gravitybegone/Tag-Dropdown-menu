@@ -1,0 +1,109 @@
+/* Tag Categories Dropdown Styles */
+
+.tag-categories-dropdown {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #333;
+    cursor: pointer;
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 100%;
+    padding: 8px 32px 8px 12px;
+    position: relative;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+/* Custom dropdown arrow */
+.tag-categories-dropdown {
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath fill='%23333' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-position: right 8px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+}
+
+/* Hover state */
+.tag-categories-dropdown:hover {
+    border-color: #999;
+}
+
+/* Focus state */
+.tag-categories-dropdown:focus {
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+    outline: 2px solid transparent;
+}
+
+/* Loading state */
+.tag-categories-dropdown.loading {
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath fill='%23333' d='M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z'/%3E%3C/svg%3E");
+    background-position: right 8px center;
+    animation: rotate 1s linear infinite;
+}
+
+/* Disabled state */
+.tag-categories-dropdown:disabled {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Option styles */
+.tag-categories-dropdown option {
+    background-color: #ffffff;
+    color: #333;
+    padding: 8px;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .tag-categories-dropdown {
+        background-color: #2c2c2c;
+        border-color: #444;
+        color: #fff;
+    }
+
+    .tag-categories-dropdown option {
+        background-color: #2c2c2c;
+        color: #fff;
+    }
+
+    .tag-categories-dropdown:hover {
+        border-color: #666;
+    }
+
+    .tag-categories-dropdown:focus {
+        border-color: #0073aa;
+        box-shadow: 0 0 0 1px #0073aa;
+    }
+}
+
+/* Animation for loading spinner */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Container wrapper styles */
+.tag-categories-wrapper {
+    margin: 1em 0;
+    position: relative;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 600px) {
+    .tag-categories-dropdown {
+        font-size: 14px;
+        padding: 6px 28px 6px 10px;
+    }
+}
